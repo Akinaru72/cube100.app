@@ -21,7 +21,7 @@ let size = DEFAULT_SIZE;
 
 import { getCubeParams } from './js/constants';
 
-let renderMode = 'expanded';
+let renderMode = 'classic';
 let cubeState = new CubeState(size);
 const scene = new THREE.Scene();
 
@@ -220,7 +220,7 @@ cube.updateResetButtons();
 let stopBackground = null;
 
 let currentBackground = 'none';
-setBackground('snow');
+// setBackground('snow');
 function setBackground(mode) {
   currentBackground = mode;
   if (stopBackground) {
