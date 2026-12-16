@@ -103,6 +103,7 @@ img {
 
 .main-nav {
   display: flex;
+  align-items: center;
   gap: 5px;
 }
 
@@ -1253,7 +1254,33 @@ img {
   align-items: center;
   border-radius: 6px;
 }
+/* ======================================= */
+.settings-wrap {
+  position: relative;
+}
 
+#settingsHint {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  pointer-events: none;
+  z-index: 100;
+  white-space: nowrap;
+}
+
+.settings-arrow {
+  font-size: 60px;
+  color: #ffd54f;
+  animation: arrowBounce 0.8s infinite alternate;
+}
+
+.settings-text {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffd54f;
+}
 /*
 @media screen and (min-width: 1024px) {
   /* .header {

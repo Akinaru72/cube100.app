@@ -539,7 +539,7 @@ settingsApplyBtn.addEventListener('click', () => {
     cubeSizeInput.value = size;
     return;
   }
-  if (newSize >= 7 && !isPremium) {
+  if (newSize >= 10 && !isPremium) {
     openPremiumModal();
     cubeSizeInput.value = size;
     return;
@@ -805,6 +805,10 @@ document.querySelector('.cube-controls').addEventListener('click', event => {
   if (event.target.closest('button')) {
     document.getElementById('startHint')?.classList.add('is-hidden');
   }
+});
+
+document.getElementById('settings-btn').addEventListener('click', () => {
+  document.getElementById('settingsHint')?.classList.add('is-hidden');
 });
 
 function startAnimationMode() {
