@@ -152,6 +152,10 @@ img {
   .header {
     align-items: baseline;
   }
+  .nav {
+    display: flex;
+    justify-content: center;
+  }
   .logo {
     font-size: 24px;
   }
@@ -161,7 +165,7 @@ img {
     height: 20px;
   }
   .menu-btn {
-    text-align: center;
+    /* text-align: center; */
   }
 }
 
@@ -333,7 +337,7 @@ img {
   }
 
   .menu-btn {
-    text-align: center;
+    /* text-align: center; */
   }
 
   .solve-btn:hover,
